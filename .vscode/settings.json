@@ -1,7 +1,6 @@
 {
     "workbench.colorTheme": "GitHub Light Colorblind (Beta)",
     "editor.fontFamily": "'DejaVu Sans Mono', Consolas, monospace",
-    "editor.wordWrap": "on",
     "editor.tabSize": 2,
     "editor.codeLensFontFamily": "'DejaVu Sans Mono', Consolas, monospace",
     "window.density.layout": "compact",
